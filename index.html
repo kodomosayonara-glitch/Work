@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Журнал наладки котлов</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Котлы">
+<meta name="theme-color" content="#14202b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <button class="tb-btn" data-act="records" aria-label="Список записей">☰</button>
+    <div class="tb-title" id="title">Новая запись</div>
+    <button class="tb-photo" data-act="photo">📷 В фото</button>
+  </header>
+
+  <main>
+    <section class="pane" id="pane-obj"></section>
+    <section class="pane" id="pane-tbl"><div class="tbl-wrap" id="wrap"></div></section>
+    <section class="pane" id="pane-notes"></section>
+  </main>
+
+  <nav class="tabs">
+    <button data-tab="obj"><span>🏭</span>Объект</button>
+    <button data-tab="tbl" class="on"><span>📋</span>Замеры</button>
+    <button data-tab="notes"><span>📝</span>Заметки</button>
+  </nav>
+</div>
+
+<div id="modal" class="modal hidden"><div class="modal-box" id="modal-box"></div></div>
+
+<script src="app.js"></script>
+</body>
+</html>
